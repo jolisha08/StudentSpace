@@ -1,16 +1,97 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎓 StudentSpace
 
-Currently, two official plugins are available:
+### Your Campus. Your Space. Your Journey.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+StudentSpace is a responsive student information portal built using **React.js, Bootstrap and CSS**. It provides a clean and creative interface for students to explore academic information and student-related services.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive navigation bar
+- Welcome section with an interactive dashboard preview
+- Student Records service section
+- Attendance service section
+- Examination service section
+- About section
+- Contact information section
+- Responsive layout for desktop and mobile screens
+- Modern design with colourful cards and interactive hover effects
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Component functionality |
+| Bootstrap | Responsive layout |
+| CSS3 | Styling and animations |
+| Vite | Development server and build tool |
+
+## 📂 Project Structure
+
+```text
+StudentSpace/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run StudentSpace locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/jolisha08/StudentSpace.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd StudentSpace
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the website.
+
+## 🎨 Design Highlights
+
+- Clean and modern user interface
+- Yellow and electric-blue colour palette
+- Rounded cards and soft backgrounds
+- Responsive design for different screen sizes
+- Simple and student-friendly navigation
+
+## 👩‍💻 Developer
+
+**Jolisha**
+
+B.Tech – Computer Science and Engineering (Cybersecurity)
+
+GitHub: [@jolisha08](https://github.com/jolisha08)
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
+
+**Built with 💙 for students.**
+
